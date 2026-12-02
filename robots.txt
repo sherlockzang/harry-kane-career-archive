@@ -1,2 +1,4 @@
 User-agent: *
-Disallow:
+Allow: /
+
+Sitemap: https://sherlockzang.github.io/harry-kane-career-archive/sitemap.xml
